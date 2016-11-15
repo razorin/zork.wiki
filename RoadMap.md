@@ -1,0 +1,13 @@
+##Roadmap
+- [ ] Cast spells skills and add magic points
+- [ ] Recruit allies to help you
+- [ ] Allow monster to move around map
+- [ ] Add skill points and unlockeable skills
+- [ ] Add defense attribute
+- [ ] Create game editor
+- [ ] Add sell command
+- [ ] Add quests list
+- [ ] Save & load data
+- [ ] Add more equip items (equip for both hands, armor, accesories)
+- [ ] Sell command
+- [ ] Add status to creatures (such as poison, curse, silent, confuse)
