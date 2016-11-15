@@ -1,0 +1,3 @@
+##FAQs
+- I found a bug! I was typping and when I try to edit...
+Nope. It's not a bug. Seriously. I think that this feature add some penalty if you are not focused on the game :)
